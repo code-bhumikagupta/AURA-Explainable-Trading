@@ -1,4 +1,4 @@
-﻿# AURA — Auditable User-Readable Agents
+# AURA — Auditable User-Readable Agents
 
 **An explainable, auditable paper-trading research application built with Python and Streamlit.**
 
@@ -111,13 +111,13 @@ uv run python -m pytest -q
 
 ## Technology Stack
 
-- **Python 3.12+** â€” application and strategy logic
-- **Streamlit** â€” interactive dashboard
-- **Pandas & NumPy** â€” historical data processing and calculations
-- **Plotly** â€” market charts
-- **SQLite** â€” persistent decision, evidence, and paper-position records
-- **Pytest** â€” automated testing
-- **uv** â€” Python dependency and environment management
+- **Python 3.12+** — application and strategy logic
+- **Streamlit** — interactive dashboard
+- **Pandas & NumPy** — historical data processing and calculations
+- **Plotly** — market charts
+- **SQLite** — persistent decision, evidence, and paper-position records
+- **Pytest** — automated testing
+- **uv** — Python dependency and environment management
 
 ## Run AURA Locally
 
