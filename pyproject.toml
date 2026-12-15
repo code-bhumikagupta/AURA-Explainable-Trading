@@ -1,0 +1,15 @@
+[project]
+name = "aura"
+version = "0.1.0"
+description = "AURA - Auditable User-Readable Agents, an explainable paper-trading research application."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.4",
+    "pandas>=3.1.0",
+    "plotly>=7.1.0",
+    "pytest>=9.2.0",
+    "streamlit>=1.66.1",
+]
+
+[tool.uv]
+package = false
